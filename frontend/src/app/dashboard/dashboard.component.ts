@@ -5,6 +5,8 @@ import { interval, Subscription } from 'rxjs';
 import { EventsService } from '../services/events.service';
 import { IncidentRow } from '../services/models';
 
+export type LlmStatus = 'ollama' | 'groq' | 'fallback' | 'unknown';
+
 @Component({
   selector: 'app-dashboard',
   standalone: true,
@@ -19,6 +21,7 @@ export class DashboardComponent implements OnInit, OnDestroy {
   selected: IncidentRow | null = null;
   flightIdInput = '';
   errorMsg = '';
+  llmStatus: LlmStatus = 'unknown';
 
   readonly severityOrder: Record<string, number> = { CRITICAL: 3, HIGH: 2, MEDIUM: 1, LOW: 0 };
 
@@ -26,13 +29,41 @@ export class DashboardComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     this.refresh();
+    this.refreshHealth();
     // Day 1 polling is fine for the build phase — swap for the SSE/WebSocket
     // stream on Day 3 so the dashboard updates without a fixed interval.
-    this.pollSub = interval(4000).subscribe(() => this.refresh());
+    this.pollSub = interval(4000).subscribe(() => {
+      this.refresh();
+      this.refreshHealth();
+    });
   }
 
   ngOnDestroy(): void {
     this.pollSub?.unsubscribe();
+  }
+
+  /** Queries ai-core /health to determine which LLM backend is live (or if it's stubbed). */
+  refreshHealth(): void {
+    this.eventsService.getHealth().subscribe((health) => {
+      if (!health) {
+        this.llmStatus = 'unknown';
+      } else if (!health.llmConfigured) {
+        this.llmStatus = 'fallback';
+      } else if (health.llmProvider === 'groq') {
+        this.llmStatus = 'groq';
+      } else {
+        this.llmStatus = 'ollama'; // default provider when configured
+      }
+    });
+  }
+
+  get llmStatusLabel(): string {
+    switch (this.llmStatus) {
+      case 'ollama':   return 'Ollama (local)';
+      case 'groq':     return 'Groq (cloud)';
+      case 'fallback': return 'Fallback — LLM stubbed';
+      default:         return 'ai-core unreachable';
+    }
   }
 
   refresh(): void {

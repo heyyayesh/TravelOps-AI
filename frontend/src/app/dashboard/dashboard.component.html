@@ -5,6 +5,10 @@
       <p class="subtitle">Operational Priority Dashboard <span class="day1-tag">Day 1 build</span></p>
     </div>
     <div class="controls">
+      <div class="llm-pill" [ngClass]="'llm-' + llmStatus" title="LLM backend live status">
+        <span class="llm-dot"></span>
+        <span class="llm-label">{{ llmStatusLabel }}</span>
+      </div>
       <input
         type="text"
         placeholder="Flight ID (optional)"

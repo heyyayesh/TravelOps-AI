@@ -50,6 +50,31 @@
   align-items: center;
 }
 
+.llm-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  white-space: nowrap;
+
+  .llm-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #9aa8ba;
+  }
+}
+.llm-ollama .llm-dot { background: var(--green); box-shadow: 0 0 6px var(--green); }
+.llm-groq .llm-dot { background: #a78bfa; box-shadow: 0 0 6px #a78bfa; }
+.llm-fallback .llm-dot { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.llm-unknown .llm-dot { background: #888a99; }
+
 .flight-input {
   padding: 8px 10px;
   border-radius: 6px;

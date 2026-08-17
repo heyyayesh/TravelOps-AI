@@ -29,3 +29,13 @@ export interface IncidentRow extends FlightEvent {
   estRevenueAtRisk: number;
   explanation: string[];
 }
+
+/** Mirrors ai-core's GET /health response — used for the LLM provider indicator. */
+export interface HealthResponse {
+  ok: boolean;
+  service: string;
+  heuristicVersion: string;
+  routeRiskModelLoaded: boolean;
+  llmProvider: string;      // "ollama" | "groq"
+  llmConfigured: boolean;   // false => LLM agents run in stub/fallback mode
+}

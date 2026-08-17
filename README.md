@@ -137,7 +137,7 @@ dashboard to read from `/api/incidents` instead of polling ingestion-service dir
   Mongo yet; the frontend still polls ingestion-service directly rather than reading
   `/api/incidents` from ops-backend.
 
-## Day 3 priorities
+## TODO
 
 1. Run `ai-core` with either backend actually live (Ollama running locally, or a real
    `GROQ_API_KEY`) and sanity-check the three LLM agents' actual output quality — the
