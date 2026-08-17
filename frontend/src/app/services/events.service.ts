@@ -2,11 +2,18 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable, forkJoin, map, switchMap, of, catchError } from 'rxjs';
 import { environment } from '../../environments/environment';
-import { FlightEvent, IncidentRow, RiskScoreResponse } from './models';
+import { FlightEvent, IncidentRow, RiskScoreResponse, HealthResponse } from './models';
 
 @Injectable({ providedIn: 'root' })
 export class EventsService {
   constructor(private http: HttpClient) {}
+
+  /** Pulls ai-core's health payload — exposes which LLM provider is active (or fallback). */
+  getHealth(): Observable<HealthResponse | null> {
+    return this.http.get<HealthResponse>(`${environment.aiCoreUrl}/health`).pipe(
+      catchError(() => of(null))
+    );
+  }
 
   getRecentEvents(limit = 30): Observable<FlightEvent[]> {
     return this.http.get<FlightEvent[]>(`${environment.ingestionServiceUrl}/events/recent?limit=${limit}`);
