@@ -1,0 +1,12 @@
+[
+  { "code": "DEL", "city": "Delhi", "hub": true },
+  { "code": "BOM", "city": "Mumbai", "hub": true },
+  { "code": "BLR", "city": "Bengaluru", "hub": true },
+  { "code": "HYD", "city": "Hyderabad", "hub": false },
+  { "code": "MAA", "city": "Chennai", "hub": false },
+  { "code": "CCU", "city": "Kolkata", "hub": false },
+  { "code": "GOI", "city": "Goa", "hub": false },
+  { "code": "DXB", "city": "Dubai", "hub": true },
+  { "code": "SIN", "city": "Singapore", "hub": false },
+  { "code": "LHR", "city": "London", "hub": false }
+]

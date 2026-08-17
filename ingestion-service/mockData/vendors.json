@@ -1,0 +1,272 @@
+[
+  {
+    "vendorId": "ven_h_del_1",
+    "type": "HOTEL",
+    "name": "Comfort Junction Delhi",
+    "city": "DEL",
+    "rating": 4.6,
+    "availableRooms": 31,
+    "pricePerNight": 3832
+  },
+  {
+    "vendorId": "ven_h_del_2",
+    "type": "HOTEL",
+    "name": "Comfort Junction Delhi",
+    "city": "DEL",
+    "rating": 4.2,
+    "availableRooms": 52,
+    "pricePerNight": 8794
+  },
+  {
+    "vendorId": "ven_t_del_1",
+    "type": "GROUND_TRANSPORT",
+    "name": "MetroLink Shuttle Delhi",
+    "city": "DEL",
+    "rating": 3.6,
+    "availableSeats": 53,
+    "pricePerSeat": 1027
+  },
+  {
+    "vendorId": "ven_h_bom_1",
+    "type": "HOTEL",
+    "name": "Skyline Inn Mumbai",
+    "city": "BOM",
+    "rating": 4,
+    "availableRooms": 36,
+    "pricePerNight": 9397
+  },
+  {
+    "vendorId": "ven_h_bom_2",
+    "type": "HOTEL",
+    "name": "Transit Suites Mumbai",
+    "city": "BOM",
+    "rating": 4.7,
+    "availableRooms": 52,
+    "pricePerNight": 7783
+  },
+  {
+    "vendorId": "ven_t_bom_2",
+    "type": "GROUND_TRANSPORT",
+    "name": "QuickCab Mumbai",
+    "city": "BOM",
+    "rating": 3.5,
+    "availableSeats": 22,
+    "pricePerSeat": 756
+  },
+  {
+    "vendorId": "ven_h_blr_1",
+    "type": "HOTEL",
+    "name": "Airport Plaza Bengaluru",
+    "city": "BLR",
+    "rating": 4.5,
+    "availableRooms": 60,
+    "pricePerNight": 8267
+  },
+  {
+    "vendorId": "ven_h_blr_2",
+    "type": "HOTEL",
+    "name": "Airport Plaza Bengaluru",
+    "city": "BLR",
+    "rating": 4.7,
+    "availableRooms": 53,
+    "pricePerNight": 6816
+  },
+  {
+    "vendorId": "ven_t_blr_3",
+    "type": "GROUND_TRANSPORT",
+    "name": "MetroLink Shuttle Bengaluru",
+    "city": "BLR",
+    "rating": 4.1,
+    "availableSeats": 72,
+    "pricePerSeat": 913
+  },
+  {
+    "vendorId": "ven_h_hyd_1",
+    "type": "HOTEL",
+    "name": "Skyline Inn Hyderabad",
+    "city": "HYD",
+    "rating": 4.8,
+    "availableRooms": 41,
+    "pricePerNight": 5006
+  },
+  {
+    "vendorId": "ven_h_hyd_2",
+    "type": "HOTEL",
+    "name": "Comfort Junction Hyderabad",
+    "city": "HYD",
+    "rating": 3.6,
+    "availableRooms": 27,
+    "pricePerNight": 2933
+  },
+  {
+    "vendorId": "ven_t_hyd_4",
+    "type": "GROUND_TRANSPORT",
+    "name": "QuickCab Hyderabad",
+    "city": "HYD",
+    "rating": 4.4,
+    "availableSeats": 61,
+    "pricePerSeat": 1161
+  },
+  {
+    "vendorId": "ven_h_maa_1",
+    "type": "HOTEL",
+    "name": "Comfort Junction Chennai",
+    "city": "MAA",
+    "rating": 4.1,
+    "availableRooms": 45,
+    "pricePerNight": 3772
+  },
+  {
+    "vendorId": "ven_h_maa_2",
+    "type": "HOTEL",
+    "name": "Skyline Inn Chennai",
+    "city": "MAA",
+    "rating": 3.6,
+    "availableRooms": 10,
+    "pricePerNight": 4749
+  },
+  {
+    "vendorId": "ven_t_maa_5",
+    "type": "GROUND_TRANSPORT",
+    "name": "MetroLink Shuttle Chennai",
+    "city": "MAA",
+    "rating": 4.3,
+    "availableSeats": 60,
+    "pricePerSeat": 1015
+  },
+  {
+    "vendorId": "ven_h_ccu_1",
+    "type": "HOTEL",
+    "name": "Airport Plaza Kolkata",
+    "city": "CCU",
+    "rating": 3.7,
+    "availableRooms": 43,
+    "pricePerNight": 6269
+  },
+  {
+    "vendorId": "ven_h_ccu_2",
+    "type": "HOTEL",
+    "name": "Transit Suites Kolkata",
+    "city": "CCU",
+    "rating": 4.1,
+    "availableRooms": 32,
+    "pricePerNight": 5648
+  },
+  {
+    "vendorId": "ven_t_ccu_6",
+    "type": "GROUND_TRANSPORT",
+    "name": "MetroLink Shuttle Kolkata",
+    "city": "CCU",
+    "rating": 3.9,
+    "availableSeats": 20,
+    "pricePerSeat": 754
+  },
+  {
+    "vendorId": "ven_h_goi_1",
+    "type": "HOTEL",
+    "name": "Skyline Inn Goa",
+    "city": "GOI",
+    "rating": 4.2,
+    "availableRooms": 37,
+    "pricePerNight": 7138
+  },
+  {
+    "vendorId": "ven_h_goi_2",
+    "type": "HOTEL",
+    "name": "Transit Suites Goa",
+    "city": "GOI",
+    "rating": 3.6,
+    "availableRooms": 8,
+    "pricePerNight": 3792
+  },
+  {
+    "vendorId": "ven_t_goi_7",
+    "type": "GROUND_TRANSPORT",
+    "name": "RideConnect Goa",
+    "city": "GOI",
+    "rating": 3.5,
+    "availableSeats": 71,
+    "pricePerSeat": 687
+  },
+  {
+    "vendorId": "ven_h_dxb_1",
+    "type": "HOTEL",
+    "name": "Transit Suites Dubai",
+    "city": "DXB",
+    "rating": 3.5,
+    "availableRooms": 51,
+    "pricePerNight": 3180
+  },
+  {
+    "vendorId": "ven_h_dxb_2",
+    "type": "HOTEL",
+    "name": "Skyline Inn Dubai",
+    "city": "DXB",
+    "rating": 3.7,
+    "availableRooms": 45,
+    "pricePerNight": 6579
+  },
+  {
+    "vendorId": "ven_t_dxb_8",
+    "type": "GROUND_TRANSPORT",
+    "name": "QuickCab Dubai",
+    "city": "DXB",
+    "rating": 4.8,
+    "availableSeats": 63,
+    "pricePerSeat": 895
+  },
+  {
+    "vendorId": "ven_h_sin_1",
+    "type": "HOTEL",
+    "name": "Airport Plaza Singapore",
+    "city": "SIN",
+    "rating": 4.2,
+    "availableRooms": 50,
+    "pricePerNight": 6331
+  },
+  {
+    "vendorId": "ven_h_sin_2",
+    "type": "HOTEL",
+    "name": "Grand Court Singapore",
+    "city": "SIN",
+    "rating": 3.5,
+    "availableRooms": 13,
+    "pricePerNight": 3199
+  },
+  {
+    "vendorId": "ven_t_sin_9",
+    "type": "GROUND_TRANSPORT",
+    "name": "MetroLink Shuttle Singapore",
+    "city": "SIN",
+    "rating": 4.4,
+    "availableSeats": 57,
+    "pricePerSeat": 805
+  },
+  {
+    "vendorId": "ven_h_lhr_1",
+    "type": "HOTEL",
+    "name": "Comfort Junction London",
+    "city": "LHR",
+    "rating": 3.4,
+    "availableRooms": 29,
+    "pricePerNight": 5063
+  },
+  {
+    "vendorId": "ven_h_lhr_2",
+    "type": "HOTEL",
+    "name": "Skyline Inn London",
+    "city": "LHR",
+    "rating": 4.6,
+    "availableRooms": 36,
+    "pricePerNight": 4173
+  },
+  {
+    "vendorId": "ven_t_lhr_10",
+    "type": "GROUND_TRANSPORT",
+    "name": "RideConnect London",
+    "city": "LHR",
+    "rating": 4.8,
+    "availableSeats": 28,
+    "pricePerSeat": 767
+  }
+]

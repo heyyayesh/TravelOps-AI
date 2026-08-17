@@ -1,0 +1,7 @@
+[
+  { "code": "AI", "name": "Air India", "baseOtp": 0.76 },
+  { "code": "6E", "name": "IndiGo", "baseOtp": 0.83 },
+  { "code": "UK", "name": "Vistara", "baseOtp": 0.79 },
+  { "code": "SG", "name": "SpiceJet", "baseOtp": 0.70 },
+  { "code": "EK", "name": "Emirates", "baseOtp": 0.81 }
+]

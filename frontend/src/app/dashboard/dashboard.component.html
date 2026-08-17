@@ -1,0 +1,92 @@
+<div class="dashboard">
+  <header class="topbar">
+    <div>
+      <h1>TravelOps AI</h1>
+      <p class="subtitle">Operational Priority Dashboard <span class="day1-tag">Day 1 build</span></p>
+    </div>
+    <div class="controls">
+      <input
+        type="text"
+        placeholder="Flight ID (optional)"
+        [(ngModel)]="flightIdInput"
+        class="flight-input"
+      />
+      <button class="btn btn-primary" (click)="triggerDisruption()">Simulate Disruption</button>
+      <button class="btn btn-storm" (click)="triggerStorm()">⛈ Storm Day</button>
+    </div>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat-card critical">
+      <div class="stat-value">{{ criticalCount }}</div>
+      <div class="stat-label">Critical</div>
+    </div>
+    <div class="stat-card high">
+      <div class="stat-value">{{ highCount }}</div>
+      <div class="stat-label">High</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">{{ incidents.length }}</div>
+      <div class="stat-label">Open incidents</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">{{ totalPassengersAffected }}</div>
+      <div class="stat-label">Passengers affected</div>
+    </div>
+  </div>
+
+  <div *ngIf="errorMsg" class="error-banner">{{ errorMsg }}</div>
+
+  <div class="content">
+    <table class="incident-table">
+      <thead>
+        <tr>
+          <th>Severity</th>
+          <th>Flight</th>
+          <th>Route</th>
+          <th>Status</th>
+          <th>Cause</th>
+          <th>Delay</th>
+          <th>Passengers</th>
+          <th>Risk score</th>
+          <th>Est. revenue at risk</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let row of incidents" (click)="select(row)" [class.selected]="selected?.eventId === row.eventId">
+          <td><span class="badge" [ngClass]="severityClass(row.severity)">{{ row.severity }}</span></td>
+          <td class="mono">{{ row.flightId }}</td>
+          <td>{{ row.route.origin }} → {{ row.route.destination }}</td>
+          <td>{{ row.status }}</td>
+          <td>{{ row.cause || '—' }}</td>
+          <td>{{ row.delayMinutes }} min</td>
+          <td>{{ row.passengerCount }}</td>
+          <td>{{ row.riskScore | number: '1.2-2' }}</td>
+          <td>₹{{ row.estRevenueAtRisk | number: '1.0-0' }}</td>
+        </tr>
+        <tr *ngIf="!incidents.length && !loading">
+          <td colspan="9" class="empty">No active disruptions. Try "Simulate Disruption" or "Storm Day".</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <aside class="drilldown" *ngIf="selected">
+      <div class="drilldown-header">
+        <h3>{{ selected.flightId }} — AI Reasoning</h3>
+        <button class="close-btn" (click)="closeDrilldown()">✕</button>
+      </div>
+      <p class="drilldown-sub">
+        <span class="badge" [ngClass]="severityClass(selected.severity)">{{ selected.severity }}</span>
+        risk score {{ selected.riskScore | number: '1.2-2' }}
+      </p>
+      <ul class="reasoning-list">
+        <li *ngFor="let line of selected.explanation">{{ line }}</li>
+      </ul>
+      <p class="drilldown-note">
+        Full multi-agent trace (Resolution / Vendor / Communication) lands here once
+        ops-backend persists Incidents (Day 2) — this panel already reads from the
+        real ai-core risk model.
+      </p>
+    </aside>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+{
+  "name": "ingestion-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simulates real-time flight status / weather / booking event streams for TravelOps AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node mockData/build-seed-data.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

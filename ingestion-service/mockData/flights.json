@@ -1,0 +1,434 @@
+[
+  {
+    "flightId": "SG100",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "MAA",
+      "destination": "SIN"
+    },
+    "scheduledDepartureLocal": "17:00",
+    "durationMinutes": 286,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "SG101",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "SIN",
+      "destination": "MAA"
+    },
+    "scheduledDepartureLocal": "09:45",
+    "durationMinutes": 376,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI102",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "CCU",
+      "destination": "GOI"
+    },
+    "scheduledDepartureLocal": "15:00",
+    "durationMinutes": 263,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI103",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "CCU",
+      "destination": "DEL"
+    },
+    "scheduledDepartureLocal": "09:00",
+    "durationMinutes": 146,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "UK104",
+    "carrier": "Vistara",
+    "carrierCode": "UK",
+    "baseOtp": 0.79,
+    "route": {
+      "origin": "DEL",
+      "destination": "BOM"
+    },
+    "scheduledDepartureLocal": "20:15",
+    "durationMinutes": 402,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "UK105",
+    "carrier": "Vistara",
+    "carrierCode": "UK",
+    "baseOtp": 0.79,
+    "route": {
+      "origin": "DEL",
+      "destination": "CCU"
+    },
+    "scheduledDepartureLocal": "15:00",
+    "durationMinutes": 335,
+    "passengerCapacity": 144,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "6E106",
+    "carrier": "IndiGo",
+    "carrierCode": "6E",
+    "baseOtp": 0.83,
+    "route": {
+      "origin": "DXB",
+      "destination": "SIN"
+    },
+    "scheduledDepartureLocal": "14:00",
+    "durationMinutes": 186,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI107",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "GOI",
+      "destination": "LHR"
+    },
+    "scheduledDepartureLocal": "06:45",
+    "durationMinutes": 247,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI108",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "BOM",
+      "destination": "DEL"
+    },
+    "scheduledDepartureLocal": "11:15",
+    "durationMinutes": 321,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI109",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "DXB",
+      "destination": "LHR"
+    },
+    "scheduledDepartureLocal": "10:30",
+    "durationMinutes": 143,
+    "passengerCapacity": 180,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "EK110",
+    "carrier": "Emirates",
+    "carrierCode": "EK",
+    "baseOtp": 0.81,
+    "route": {
+      "origin": "BOM",
+      "destination": "LHR"
+    },
+    "scheduledDepartureLocal": "15:45",
+    "durationMinutes": 248,
+    "passengerCapacity": 180,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "6E111",
+    "carrier": "IndiGo",
+    "carrierCode": "6E",
+    "baseOtp": 0.83,
+    "route": {
+      "origin": "CCU",
+      "destination": "HYD"
+    },
+    "scheduledDepartureLocal": "18:15",
+    "durationMinutes": 254,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "SG112",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "LHR",
+      "destination": "SIN"
+    },
+    "scheduledDepartureLocal": "12:30",
+    "durationMinutes": 191,
+    "passengerCapacity": 144,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "SG113",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "HYD",
+      "destination": "DXB"
+    },
+    "scheduledDepartureLocal": "21:00",
+    "durationMinutes": 265,
+    "passengerCapacity": 220,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI114",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "LHR",
+      "destination": "BOM"
+    },
+    "scheduledDepartureLocal": "17:30",
+    "durationMinutes": 161,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI115",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "GOI",
+      "destination": "HYD"
+    },
+    "scheduledDepartureLocal": "08:30",
+    "durationMinutes": 434,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "SG116",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "HYD",
+      "destination": "BOM"
+    },
+    "scheduledDepartureLocal": "20:15",
+    "durationMinutes": 73,
+    "passengerCapacity": 180,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "SG117",
+    "carrier": "SpiceJet",
+    "carrierCode": "SG",
+    "baseOtp": 0.7,
+    "route": {
+      "origin": "SIN",
+      "destination": "LHR"
+    },
+    "scheduledDepartureLocal": "08:30",
+    "durationMinutes": 271,
+    "passengerCapacity": 144,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "AI118",
+    "carrier": "Air India",
+    "carrierCode": "AI",
+    "baseOtp": 0.76,
+    "route": {
+      "origin": "DXB",
+      "destination": "BLR"
+    },
+    "scheduledDepartureLocal": "09:15",
+    "durationMinutes": 81,
+    "passengerCapacity": 144,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "EK119",
+    "carrier": "Emirates",
+    "carrierCode": "EK",
+    "baseOtp": 0.81,
+    "route": {
+      "origin": "CCU",
+      "destination": "LHR"
+    },
+    "scheduledDepartureLocal": "07:00",
+    "durationMinutes": 300,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "6E120",
+    "carrier": "IndiGo",
+    "carrierCode": "6E",
+    "baseOtp": 0.83,
+    "route": {
+      "origin": "MAA",
+      "destination": "GOI"
+    },
+    "scheduledDepartureLocal": "12:15",
+    "durationMinutes": 438,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "UK121",
+    "carrier": "Vistara",
+    "carrierCode": "UK",
+    "baseOtp": 0.79,
+    "route": {
+      "origin": "GOI",
+      "destination": "CCU"
+    },
+    "scheduledDepartureLocal": "15:00",
+    "durationMinutes": 203,
+    "passengerCapacity": 168,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "6E122",
+    "carrier": "IndiGo",
+    "carrierCode": "6E",
+    "baseOtp": 0.83,
+    "route": {
+      "origin": "GOI",
+      "destination": "BLR"
+    },
+    "scheduledDepartureLocal": "08:30",
+    "durationMinutes": 199,
+    "passengerCapacity": 144,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  },
+  {
+    "flightId": "6E123",
+    "carrier": "IndiGo",
+    "carrierCode": "6E",
+    "baseOtp": 0.83,
+    "route": {
+      "origin": "DEL",
+      "destination": "CCU"
+    },
+    "scheduledDepartureLocal": "08:15",
+    "durationMinutes": 226,
+    "passengerCapacity": 180,
+    "fareClassSplit": {
+      "economy": 0.82,
+      "premium": 0.13,
+      "business": 0.05
+    }
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "modelVersion": "rf-route-risk-v1-bts2016_2019",
+  "trainedOn": "US DOT/BTS Airline Delay Cause dataset, 2016-2018 (train) predicting 2019 (test)",
+  "sourceUrl": "https://github.com/raghav-19/Flight-Delay-Analysis-with-Tableau/blob/master/airline_delay_causes.csv",
+  "trainRows": 44909,
+  "testRows": 20927,
+  "accuracy": 0.4197,
+  "severityLabels": [
+    "LOW",
+    "MEDIUM",
+    "HIGH",
+    "CRITICAL"
+  ],
+  "precisionPerClass": {
+    "LOW": 0.4102,
+    "MEDIUM": 0.3704,
+    "HIGH": 0.4005,
+    "CRITICAL": 0.4685
+  },
+  "recallPerClass": {
+    "LOW": 0.5838,
+    "MEDIUM": 0.3305,
+    "HIGH": 0.2458,
+    "CRITICAL": 0.5333
+  },
+  "f1PerClass": {
+    "LOW": 0.4818,
+    "MEDIUM": 0.3493,
+    "HIGH": 0.3046,
+    "CRITICAL": 0.4988
+  },
+  "supportPerClass": {
+    "LOW": 4411,
+    "MEDIUM": 4786,
+    "HIGH": 5668,
+    "CRITICAL": 6062
+  },
+  "confusionMatrix": {
+    "labels": [
+      "LOW",
+      "MEDIUM",
+      "HIGH",
+      "CRITICAL"
+    ],
+    "matrix": [
+      [
+        2575,
+        789,
+        224,
+        823
+      ],
+      [
+        1353,
+        1582,
+        846,
+        1005
+      ],
+      [
+        1092,
+        1343,
+        1393,
+        1840
+      ],
+      [
+        1257,
+        557,
+        1015,
+        3233
+      ]
+    ]
+  },
+  "topFeatureImportances": [
+    {
+      "feature": "log_arr_flights",
+      "importance": 0.2058
+    },
+    {
+      "feature": "month_cos",
+      "importance": 0.1813
+    },
+    {
+      "feature": "carrier_DL",
+      "importance": 0.1356
+    },
+    {
+      "feature": "month_sin",
+      "importance": 0.1294
+    },
+    {
+      "feature": "carrier_B6",
+      "importance": 0.0474
+    },
+    {
+      "feature": "carrier_AS",
+      "importance": 0.0361
+    },
+    {
+      "feature": "carrier_F9",
+      "importance": 0.0359
+    },
+    {
+      "feature": "airport_EWR",
+      "importance": 0.0245
+    },
+    {
+      "feature": "airport_OTHER",
+      "importance": 0.0244
+    },
+    {
+      "feature": "carrier_AA",
+      "importance": 0.0224
+    },
+    {
+      "feature": "carrier_WN",
+      "importance": 0.0161
+    },
+    {
+      "feature": "carrier_OO",
+      "importance": 0.0132
+    },
+    {
+      "feature": "carrier_OH",
+      "importance": 0.0131
+    },
+    {
+      "feature": "carrier_HA",
+      "importance": 0.0121
+    },
+    {
+      "feature": "airport_LGA",
+      "importance": 0.0118
+    }
+  ],
+  "bucketThresholds": {
+    "q25": 0.1186,
+    "q50": 0.1722,
+    "q75": 0.2353
+  }
+}

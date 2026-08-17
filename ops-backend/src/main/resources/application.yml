@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ops-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/travelops}
+
+aicore:
+  base-url: ${AI_CORE_URL:http://localhost:4002}
+
+logging:
+  level:
+    com.travelops: INFO
